@@ -39,3 +39,14 @@ h1 { font-size: 20px; margin-bottom: 6px; }
     padding: 6px ;
     font-size: 14px;
  }
+
+. farmer-link{
+ color:#165535;
+ font-weight:600;
+ text-decoration:none;
+ cursor:pointer;
+}
+.farmer-link:hover {
+ text-decoration:underline;
+}
+ }
