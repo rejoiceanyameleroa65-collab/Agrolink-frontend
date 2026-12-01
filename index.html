@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroLink</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <main>
+
+    <!-- Welcome Screen -->
+    <section class="welcome-container" id="welcome-screen">
+
+        <div class="logo-section">
+            <h1>AgroLink</h1>
+            <p>Connect • Trade • Grow</p>
+        </div>
+
+        <div class="button-section">
+            <button type="button" class="primary-btn" id="show-signup">
+    Create Account
+</button>
+
+<button type="button" class="secondary-btn" id="show-login">
+    Sign in
+</button>
+        </div>
+
+    </section>
+
+
+    <!-- Create Account Screen -->
+    <section class="signup-container hidden" id="signup-screen">
+
+        <div class="signup-header">
+            <h1>Create Account</h1>
+            <p>Join AgroLink and start growing with us.</p>
+        </div>
+
+        <form id="signup-form">
+
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email address">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create a password">
+            </div>
+
+            <div class="form-group">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" placeholder="Confirm your password">
+            </div>
+
+            <button type="submit" class="primary-btn">
+                Create Account
+            </button>
+
+        </form>
+
+       <p class="login-link">
+    Already have an account?
+    <a href="#" id="signup-to-login">Sign in</a>
+</p>
+    </section>
+    <!-- Email Verification Screen -->
+<section class="verification-container hidden" id="verification-screen">
+
+    <div class="verification-header">
+        <h1>Verify Your Email</h1>
+        <p>
+            We've sent a verification code to your email address.
+            Please enter the code below.
+        </p>
+    </div>
+
+    <form id="verification-form">
+
+        <div class="otp-container">
+
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+
+        </div>
+
+        <button type="submit" class="primary-btn">
+            Verify Email
+        </button>
+
+    </form>
+
+    <p class="resend-code">
+        Didn't receive the code? <a href="#">Resend Code</a>
+    </p>
+
+</section>
+
+<!-- Sign In Screen -->
+<section class="login-container hidden" id="login-screen">
+
+    <div class="login-header">
+        <h1>Welcome Back</h1>
+        <p>Sign in to continue to AgroLink.</p>
+    </div>
+
+    <form id="login-form">
+
+        <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <input
+                type="email"
+                id="login-email"
+                placeholder="Enter your email address"
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="login-password">Password</label>
+            <input
+                type="password"
+                id="login-password"
+                placeholder="Enter your password"
+            >
+        </div>
+
+        <div class="forgot-password">
+            <a href="#">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="primary-btn">
+            Sign In
+        </button>
+
+    </form>
+
+    <p class="register-link">
+        Don't have an account?
+        <a href="#" id="back-to-signup">Create Account</a>
+    </p>
+
+</section>
+
+</main>
+    <script src="script.js"></script>
+</body>
+</html>

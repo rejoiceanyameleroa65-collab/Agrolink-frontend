@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AgroLink | Farmer onboarding</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <section id="step1"><a href="dashboard.html">Back to dashboard</a>
+            <p class="step">Step 1 of 3</p>
+            <h1>Farmers Profile</h1>
+            <form id="farmer"><label>Full Name<input name="fullName" autocomplete="name"
+                        placeholder="Enter your full name" required></label><label>Address<input name="address"
+                        autocomplete="street-address" placeholder="Enter your address" required></label><label>Phone
+                    number<input name="phone" type="tel" autocomplete="tel" placeholder="Enter your phone number"
+                        required></label><label>Upload a valid means of identification <small>(NIN, Voters card, driving
+                        license, passport)*</small><span class="upload crossed"><input type="file" name="identity"
+                            accept="image/*,application/pdf" required><span>Choose identification
+                            file</span></span></label><label>Scan face*<span class="upload crossed short"><input
+                            type="file" name="face" accept="image/*" capture="user" required><span>Capture or choose
+                            photo</span></span></label><button class="primary">Continue</button></form>
+        </section>
+        <section id="step2" hidden><button class="back" data-go="step1">Back to farmers profile</button>
+            <p class="step">Step 2 of 3</p>
+            <h1>Farm Profile</h1>
+            <form id="farm"><label>Farm Name<input name="farmName" placeholder="Enter your farm name"
+                        required></label><label>Upload image of farm<span class="upload farm-image"><img src="farm.jpg"
+                            alt="Example farm image"><input type="file" name="farmImage" accept="image/*"
+                            required><span>Choose farm image</span></span></label><label>Farm location (City, State,
+                    LGA)<input name="location" placeholder="Enter your farm location" required></label><button
+                    class="primary">Continue to produce &amp; pricing</button></form>
+        </section>
+        <section id="step3" hidden><button class="back" data-go="step2">Back to farm profile</button>
+            <p class="step">Step 3 of 3</p>
+            <h1>Add Product and its pricing</h1>
+            <form id="produce"><label>Product Category<select name="category"
+                        id="category"></select></label><label>Produce Name<select name="produceName"
+                        id="produceName"></select></label>
+                <div class="pair"><label>Price (₦)*<input name="price" type="number" min="0.01" step="0.01"
+                            required></label><label>Unit<select name="unit">
+                            <option>Kg</option>
+                            <option>Bag</option>
+                            <option>Crate</option>
+                            <option>Piece</option>
+                        </select></label></div><label>Add produce image<span class="upload short"><input name="image"
+                            type="file" accept="image/*"><span>Choose produce image</span></span></label><button
+                    class="outline">⊕ Add produce listing</button>
+            </form>
+            <p>Produce ready to publish</p>
+            <div id="list" aria-live="polite"></div><button id="publish" class="primary" disabled>Publish
+                Profile</button>
+            
+        </section>
+        <section id="success" hidden>
+            <div class="tick" aria-hidden="true">✓</div>
+            <h1>Your farmers profile is ready</h1>
+            <p>Buyers can now find your farm and your produce.</p>
+            
+             <a class="primary" href="../index.html">Go to AgroLink</a>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
